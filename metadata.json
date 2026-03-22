@@ -1,0 +1,5 @@
+{
+  "name": "转转二手手机交易",
+  "description": "一个专业的二手手机交易平台，支持高并发抢单服务。",
+  "requestFramePermissions": []
+}
